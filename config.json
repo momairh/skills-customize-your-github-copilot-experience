@@ -72,6 +72,13 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "file-handling-error-handling",
+      "title": "File Handling & Error Handling",
+      "description": "Reading/writing files and handling errors gracefully in Python",
+      "path": "assignments/file-handling-error-handling",
+      "dueDate": "2026-09-03"
     }
   ]
 }
